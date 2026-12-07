@@ -1,0 +1,48 @@
+{
+  "measured_at": "2026-12-05T16:39:16-06:00",
+  "revision": "c1b62d28af3f2660537b18d298bd8de909d24304",
+  "system": "Linux",
+  "architecture": "x86_64",
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "model_version": "clip-ViT-B-32-zero-shot-prompts-v1",
+  "classify": {
+    "n": 20,
+    "p50_ms": 64.215,
+    "p95_ms": 65.211,
+    "example_category": "pothole",
+    "eval_n": 30,
+    "requires_confirmation": true,
+    "p50_target_ms": 2000,
+    "p95_target_ms": 5000
+  },
+  "nearby": {
+    "n": 20,
+    "p50_ms": 29.235,
+    "p95_ms": 30.284,
+    "p95_target_ms": 500,
+    "as_of": "2026-11-03T07:46:45Z",
+    "available": true,
+    "coverage_complete": false,
+    "total_count": 2,
+    "same_category_count": 1,
+    "related_category_count": 1,
+    "radius_m": 200,
+    "days": 90
+  },
+  "history_cached": {
+    "n": 20,
+    "p50_ms": 6.765,
+    "p95_ms": 7.342,
+    "p95_target_ms": 500,
+    "zip_code": "19143",
+    "median_days": 24.14,
+    "closures": 328,
+    "citywide_median_days": 12.04,
+    "citywide_closures": 8988,
+    "as_of": "2026-11-03T07:46:45Z"
+  },
+  "model_startup": {
+    "n": 1,
+    "ms": 3649.16
+  }
+}

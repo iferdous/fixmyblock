@@ -1,0 +1,523 @@
+{
+  "measured_at": "2026-12-05T18:04:17-06:00",
+  "model": "ViT-B-32",
+  "pretrained": "laion2b_s34b_b79k",
+  "checkpoint_sha256": "ac4f8c4b88af6d963118cbf40ad93176d092abbedfcb752601ae1866352656e6",
+  "prompt_version": "text-v1",
+  "temperature": 12.0,
+  "n": 20,
+  "clip_text": {
+    "top1_correct": 20,
+    "top1_accuracy": 1.0,
+    "top3_correct": 20,
+    "top3_accuracy": 1.0
+  },
+  "keyword_baseline": {
+    "top1_correct": 19,
+    "top1_accuracy": 0.95,
+    "top3_correct": 20,
+    "top3_accuracy": 1.0
+  },
+  "cases": [
+    {
+      "id": "TXT-01",
+      "expected": "pothole",
+      "ambiguous": false,
+      "clip_top1": "pothole",
+      "clip_top1_score": 0.5744,
+      "clip_top3": [
+        [
+          "pothole",
+          0.5744
+        ],
+        [
+          "sidewalk",
+          0.1319
+        ],
+        [
+          "abandoned_vehicle",
+          0.087
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "pothole",
+      "keyword_hit_top1": true
+    },
+    {
+      "id": "TXT-02",
+      "expected": "pothole",
+      "ambiguous": false,
+      "clip_top1": "pothole",
+      "clip_top1_score": 0.5986,
+      "clip_top3": [
+        [
+          "pothole",
+          0.5986
+        ],
+        [
+          "sidewalk",
+          0.1707
+        ],
+        [
+          "abandoned_vehicle",
+          0.0644
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "pothole",
+      "keyword_hit_top1": true
+    },
+    {
+      "id": "TXT-03",
+      "expected": "abandoned_vehicle",
+      "ambiguous": false,
+      "clip_top1": "abandoned_vehicle",
+      "clip_top1_score": 0.6288,
+      "clip_top3": [
+        [
+          "abandoned_vehicle",
+          0.6288
+        ],
+        [
+          "pothole",
+          0.0834
+        ],
+        [
+          "missed_trash",
+          0.0797
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "abandoned_vehicle",
+      "keyword_hit_top1": true
+    },
+    {
+      "id": "TXT-04",
+      "expected": "abandoned_vehicle",
+      "ambiguous": false,
+      "clip_top1": "abandoned_vehicle",
+      "clip_top1_score": 0.5535,
+      "clip_top3": [
+        [
+          "abandoned_vehicle",
+          0.5535
+        ],
+        [
+          "missed_trash",
+          0.1238
+        ],
+        [
+          "pothole",
+          0.0724
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "abandoned_vehicle",
+      "keyword_hit_top1": true
+    },
+    {
+      "id": "TXT-05",
+      "expected": "graffiti",
+      "ambiguous": false,
+      "clip_top1": "graffiti",
+      "clip_top1_score": 0.8124,
+      "clip_top3": [
+        [
+          "graffiti",
+          0.8124
+        ],
+        [
+          "illegal_dumping",
+          0.0418
+        ],
+        [
+          "missed_trash",
+          0.0354
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "graffiti",
+      "keyword_hit_top1": true
+    },
+    {
+      "id": "TXT-06",
+      "expected": "graffiti",
+      "ambiguous": false,
+      "clip_top1": "graffiti",
+      "clip_top1_score": 0.9014,
+      "clip_top3": [
+        [
+          "graffiti",
+          0.9014
+        ],
+        [
+          "illegal_dumping",
+          0.0179
+        ],
+        [
+          "abandoned_vehicle",
+          0.0168
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "graffiti",
+      "keyword_hit_top1": true
+    },
+    {
+      "id": "TXT-07",
+      "expected": "illegal_dumping",
+      "ambiguous": false,
+      "clip_top1": "illegal_dumping",
+      "clip_top1_score": 0.6468,
+      "clip_top3": [
+        [
+          "illegal_dumping",
+          0.6468
+        ],
+        [
+          "missed_trash",
+          0.0901
+        ],
+        [
+          "abandoned_vehicle",
+          0.071
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "illegal_dumping",
+      "keyword_hit_top1": true
+    },
+    {
+      "id": "TXT-08",
+      "expected": "illegal_dumping",
+      "ambiguous": false,
+      "clip_top1": "illegal_dumping",
+      "clip_top1_score": 0.7432,
+      "clip_top3": [
+        [
+          "illegal_dumping",
+          0.7432
+        ],
+        [
+          "abandoned_vehicle",
+          0.0803
+        ],
+        [
+          "pothole",
+          0.0521
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "illegal_dumping",
+      "keyword_hit_top1": true
+    },
+    {
+      "id": "TXT-09",
+      "expected": "streetlight",
+      "ambiguous": false,
+      "clip_top1": "streetlight",
+      "clip_top1_score": 0.853,
+      "clip_top3": [
+        [
+          "streetlight",
+          0.853
+        ],
+        [
+          "abandoned_vehicle",
+          0.0286
+        ],
+        [
+          "missed_trash",
+          0.0276
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "streetlight",
+      "keyword_hit_top1": true
+    },
+    {
+      "id": "TXT-10",
+      "expected": "streetlight",
+      "ambiguous": false,
+      "clip_top1": "streetlight",
+      "clip_top1_score": 0.7064,
+      "clip_top3": [
+        [
+          "streetlight",
+          0.7064
+        ],
+        [
+          "sidewalk",
+          0.0604
+        ],
+        [
+          "abandoned_vehicle",
+          0.0588
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "streetlight",
+      "keyword_hit_top1": true
+    },
+    {
+      "id": "TXT-11",
+      "expected": "sidewalk",
+      "ambiguous": false,
+      "clip_top1": "sidewalk",
+      "clip_top1_score": 0.7372,
+      "clip_top3": [
+        [
+          "sidewalk",
+          0.7372
+        ],
+        [
+          "pothole",
+          0.0962
+        ],
+        [
+          "abandoned_vehicle",
+          0.0389
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "sidewalk",
+      "keyword_hit_top1": true
+    },
+    {
+      "id": "TXT-12",
+      "expected": "sidewalk",
+      "ambiguous": false,
+      "clip_top1": "sidewalk",
+      "clip_top1_score": 0.5582,
+      "clip_top3": [
+        [
+          "sidewalk",
+          0.5582
+        ],
+        [
+          "pothole",
+          0.2341
+        ],
+        [
+          "illegal_dumping",
+          0.0639
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "sidewalk",
+      "keyword_hit_top1": true
+    },
+    {
+      "id": "TXT-13",
+      "expected": "missed_trash",
+      "ambiguous": false,
+      "clip_top1": "missed_trash",
+      "clip_top1_score": 0.6795,
+      "clip_top3": [
+        [
+          "missed_trash",
+          0.6795
+        ],
+        [
+          "illegal_dumping",
+          0.1083
+        ],
+        [
+          "abandoned_vehicle",
+          0.0565
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "missed_trash",
+      "keyword_hit_top1": true
+    },
+    {
+      "id": "TXT-14",
+      "expected": "missed_trash",
+      "ambiguous": false,
+      "clip_top1": "missed_trash",
+      "clip_top1_score": 0.7894,
+      "clip_top3": [
+        [
+          "missed_trash",
+          0.7894
+        ],
+        [
+          "illegal_dumping",
+          0.0741
+        ],
+        [
+          "graffiti",
+          0.0322
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "missed_trash",
+      "keyword_hit_top1": true
+    },
+    {
+      "id": "TXT-15",
+      "expected": "vacant_lot",
+      "ambiguous": false,
+      "clip_top1": "vacant_lot",
+      "clip_top1_score": 0.6946,
+      "clip_top3": [
+        [
+          "vacant_lot",
+          0.6946
+        ],
+        [
+          "missed_trash",
+          0.0794
+        ],
+        [
+          "illegal_dumping",
+          0.074
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "vacant_lot",
+      "keyword_hit_top1": true
+    },
+    {
+      "id": "TXT-16",
+      "expected": "vacant_lot",
+      "ambiguous": false,
+      "clip_top1": "vacant_lot",
+      "clip_top1_score": 0.7578,
+      "clip_top3": [
+        [
+          "vacant_lot",
+          0.7578
+        ],
+        [
+          "illegal_dumping",
+          0.0714
+        ],
+        [
+          "missed_trash",
+          0.0498
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "vacant_lot",
+      "keyword_hit_top1": true
+    },
+    {
+      "id": "TXT-17",
+      "expected": "pothole",
+      "ambiguous": true,
+      "clip_top1": "pothole",
+      "clip_top1_score": 0.3308,
+      "clip_top3": [
+        [
+          "pothole",
+          0.3308
+        ],
+        [
+          "abandoned_vehicle",
+          0.3107
+        ],
+        [
+          "sidewalk",
+          0.1308
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "abandoned_vehicle",
+      "keyword_hit_top1": false
+    },
+    {
+      "id": "TXT-18",
+      "expected": "sidewalk",
+      "ambiguous": true,
+      "clip_top1": "sidewalk",
+      "clip_top1_score": 0.668,
+      "clip_top3": [
+        [
+          "sidewalk",
+          0.668
+        ],
+        [
+          "pothole",
+          0.0716
+        ],
+        [
+          "illegal_dumping",
+          0.0667
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "sidewalk",
+      "keyword_hit_top1": true
+    },
+    {
+      "id": "TXT-19",
+      "expected": "illegal_dumping",
+      "ambiguous": true,
+      "clip_top1": "illegal_dumping",
+      "clip_top1_score": 0.5153,
+      "clip_top3": [
+        [
+          "illegal_dumping",
+          0.5153
+        ],
+        [
+          "missed_trash",
+          0.1767
+        ],
+        [
+          "abandoned_vehicle",
+          0.0705
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "illegal_dumping",
+      "keyword_hit_top1": true
+    },
+    {
+      "id": "TXT-20",
+      "expected": "streetlight",
+      "ambiguous": true,
+      "clip_top1": "streetlight",
+      "clip_top1_score": 0.3038,
+      "clip_top3": [
+        [
+          "streetlight",
+          0.3038
+        ],
+        [
+          "missed_trash",
+          0.1466
+        ],
+        [
+          "abandoned_vehicle",
+          0.1332
+        ]
+      ],
+      "clip_hit_top1": true,
+      "clip_hit_top3": true,
+      "keyword_top1": "streetlight",
+      "keyword_hit_top1": true
+    }
+  ]
+}

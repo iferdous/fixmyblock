@@ -1,0 +1,175 @@
+{
+  "status": "plan_and_synthetic_verification",
+  "taxonomy_version": "philly-photo-v1",
+  "history_source": {
+    "receipt": "docs/measurements/median-table.json",
+    "window_start": "2024-11-03T07:46:45+00:00",
+    "as_of": "2026-11-03T07:46:45+00:00"
+  },
+  "photo_categories": [
+    {
+      "category_id": "pothole",
+      "city_label": "Pothole Repair",
+      "mode": "photo",
+      "agency": "Department of Streets",
+      "source_routes": [
+        {
+          "service_name": "Street Defect",
+          "service_type": "Pothole Repair",
+          "source_url": "https://www.phila.gov/services/streets-sidewalks-alleys/report-a-problem-on-a-city-street-sidewalk-or-alley/report-a-pothole-or-other-street-damage/"
+        }
+      ],
+      "requests": 9294,
+      "eligible_closed": 8988
+    },
+    {
+      "category_id": "abandoned_vehicle",
+      "city_label": "Abandoned Vehicle",
+      "mode": "photo",
+      "agency": "Philadelphia Police Department",
+      "source_routes": [
+        {
+          "service_name": "Abandoned Vehicle",
+          "service_type": "Abandoned Vehicle",
+          "source_url": "https://www.phila.gov/2021-04-19-everything-you-need-to-know-about-abandoned-vehicles-in-philadelphia/"
+        }
+      ],
+      "requests": 42721,
+      "eligible_closed": 18821
+    },
+    {
+      "category_id": "graffiti",
+      "city_label": "Graffiti Removal",
+      "mode": "photo",
+      "agency": "Community Life Improvement Program",
+      "source_routes": [
+        {
+          "service_name": "Graffiti Removal",
+          "service_type": "Graffiti Removal",
+          "source_url": "https://www.phila.gov/programs/graffiti-abatement-team/"
+        }
+      ],
+      "requests": 12872,
+      "eligible_closed": 12756
+    },
+    {
+      "category_id": "illegal_dumping",
+      "city_label": "Illegal Dumping",
+      "mode": "photo",
+      "agency": "Department of Sanitation",
+      "source_routes": [
+        {
+          "service_name": "Illegal Dumping",
+          "service_type": "Illegal Dumping",
+          "source_url": "https://www.phila.gov/services/trash-recycling-city-upkeep/report-a-problem-with-trash-recycling-or-city-upkeep/report-illegal-dumping/"
+        },
+        {
+          "service_name": "Illegal Dumping",
+          "service_type": "Short Dumping",
+          "source_url": "https://www.phila.gov/services/trash-recycling-city-upkeep/report-a-problem-with-trash-recycling-or-city-upkeep/report-illegal-dumping/"
+        }
+      ],
+      "requests": 36468,
+      "eligible_closed": 36270
+    },
+    {
+      "category_id": "streetlight",
+      "city_label": "Street Light Outage",
+      "mode": "photo",
+      "agency": "Department of Streets",
+      "source_routes": [
+        {
+          "service_name": "Street Light Outage",
+          "service_type": "Street Light Outage",
+          "source_url": "https://www.phila.gov/services/streets-sidewalks-alleys/report-a-problem-on-a-city-street-sidewalk-or-alley/report-a-problem-with-a-street-or-alley-light/"
+        }
+      ],
+      "requests": 10659,
+      "eligible_closed": 9909
+    },
+    {
+      "category_id": "sidewalk",
+      "city_label": "Dangerous Sidewalk",
+      "mode": "photo",
+      "agency": "Department of Streets",
+      "source_routes": [
+        {
+          "service_name": "Dangerous Sidewalk",
+          "service_type": "Dangerous Sidewalk",
+          "source_url": "https://www.phila.gov/media/20241125115930/pchr-good-neighbor-guide-2024-en.pdf#page=19"
+        }
+      ],
+      "requests": 5439,
+      "eligible_closed": 5269
+    }
+  ],
+  "context_only_routes": [
+    {
+      "category_id": "missed_trash",
+      "city_label": "Rubbish Collection",
+      "mode": "resident_context",
+      "agency": "Department of Sanitation",
+      "source_routes": [
+        {
+          "service_name": "Rubbish/Recyclable Material Collection",
+          "service_type": "Rubbish Collection",
+          "source_url": "https://www.phila.gov/services/trash-recycling-city-upkeep/report-a-problem-with-trash-recycling-or-city-upkeep/report-missed-trash-or-recycling-pickup/"
+        }
+      ],
+      "requests": 46535,
+      "eligible_closed": 46297
+    },
+    {
+      "category_id": "vacant_lot",
+      "city_label": "Vacant Lot",
+      "mode": "resident_context",
+      "agency": "Community Life Improvement Program",
+      "source_routes": [
+        {
+          "service_name": "Maintenance Complaint",
+          "service_type": "Vacant Lot",
+          "source_url": "https://www.phila.gov/services/trash-recycling-city-upkeep/report-a-problem-with-trash-recycling-or-city-upkeep/request-a-vacant-lot-cleanup/"
+        }
+      ],
+      "requests": 11785,
+      "eligible_closed": 10531
+    }
+  ],
+  "public_zero_shot_evaluation": {
+    "photo_target": 60,
+    "photo_target_per_category": 10,
+    "approved_source_families": [
+      "Wikimedia Commons",
+      "Open Images",
+      "COCO controls"
+    ],
+    "real_photo_review": "stage_4"
+  },
+  "optional_supervised_split": {
+    "recipe": "group-stratified-v1",
+    "random_seed": 42,
+    "minimum_eligible_photos": 200,
+    "minimum_eligible_photos_per_category": 20,
+    "minimum_independent_scenes_per_category": 3,
+    "target_sizes": [
+      {
+        "eligible_photos": 200,
+        "train": 140,
+        "val": 30,
+        "test": 30
+      },
+      {
+        "eligible_photos": 350,
+        "train": 245,
+        "val": 52,
+        "test": 53
+      },
+      {
+        "eligible_photos": 500,
+        "train": 350,
+        "val": 75,
+        "test": 75
+      }
+    ]
+  }
+}

@@ -1,0 +1,520 @@
+{
+  "measured_at": "2026-12-05T18:33:10-06:00",
+  "seed": 42,
+  "minimum_closed": 10,
+  "window_days": 730,
+  "as_of": "2026-11-03T07:46:45+00:00",
+  "sampled_zips": [
+    "19103",
+    "19111",
+    "19114",
+    "19115",
+    "19116",
+    "19123",
+    "19124",
+    "19126",
+    "19143",
+    "19149"
+  ],
+  "categories": [
+    "abandoned_vehicle",
+    "graffiti",
+    "illegal_dumping",
+    "missed_trash",
+    "pothole",
+    "sidewalk",
+    "streetlight",
+    "vacant_lot"
+  ],
+  "total_pairs": 80,
+  "usable_pairs": 78,
+  "sparse_pairs_nonzero": 2,
+  "zero_pairs": 0,
+  "coverage_ratio": 0.975,
+  "citywide_snapshot": {
+    "eligible_zip_groups": 359,
+    "sparse_zip_groups": 18
+  },
+  "pairs": [
+    {
+      "zip_code": "19103",
+      "category_id": "abandoned_vehicle",
+      "n": 5,
+      "status": "not_enough_data"
+    },
+    {
+      "zip_code": "19103",
+      "category_id": "graffiti",
+      "n": 506,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19103",
+      "category_id": "illegal_dumping",
+      "n": 508,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19103",
+      "category_id": "missed_trash",
+      "n": 520,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19103",
+      "category_id": "pothole",
+      "n": 82,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19103",
+      "category_id": "sidewalk",
+      "n": 111,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19103",
+      "category_id": "streetlight",
+      "n": 418,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19103",
+      "category_id": "vacant_lot",
+      "n": 19,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19111",
+      "category_id": "abandoned_vehicle",
+      "n": 1100,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19111",
+      "category_id": "graffiti",
+      "n": 104,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19111",
+      "category_id": "illegal_dumping",
+      "n": 349,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19111",
+      "category_id": "missed_trash",
+      "n": 995,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19111",
+      "category_id": "pothole",
+      "n": 332,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19111",
+      "category_id": "sidewalk",
+      "n": 223,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19111",
+      "category_id": "streetlight",
+      "n": 267,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19111",
+      "category_id": "vacant_lot",
+      "n": 33,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19114",
+      "category_id": "abandoned_vehicle",
+      "n": 278,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19114",
+      "category_id": "graffiti",
+      "n": 53,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19114",
+      "category_id": "illegal_dumping",
+      "n": 141,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19114",
+      "category_id": "missed_trash",
+      "n": 397,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19114",
+      "category_id": "pothole",
+      "n": 130,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19114",
+      "category_id": "sidewalk",
+      "n": 48,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19114",
+      "category_id": "streetlight",
+      "n": 146,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19114",
+      "category_id": "vacant_lot",
+      "n": 21,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19115",
+      "category_id": "abandoned_vehicle",
+      "n": 256,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19115",
+      "category_id": "graffiti",
+      "n": 28,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19115",
+      "category_id": "illegal_dumping",
+      "n": 108,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19115",
+      "category_id": "missed_trash",
+      "n": 716,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19115",
+      "category_id": "pothole",
+      "n": 178,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19115",
+      "category_id": "sidewalk",
+      "n": 49,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19115",
+      "category_id": "streetlight",
+      "n": 201,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19115",
+      "category_id": "vacant_lot",
+      "n": 7,
+      "status": "not_enough_data"
+    },
+    {
+      "zip_code": "19116",
+      "category_id": "abandoned_vehicle",
+      "n": 271,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19116",
+      "category_id": "graffiti",
+      "n": 20,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19116",
+      "category_id": "illegal_dumping",
+      "n": 135,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19116",
+      "category_id": "missed_trash",
+      "n": 639,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19116",
+      "category_id": "pothole",
+      "n": 305,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19116",
+      "category_id": "sidewalk",
+      "n": 57,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19116",
+      "category_id": "streetlight",
+      "n": 270,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19116",
+      "category_id": "vacant_lot",
+      "n": 13,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19123",
+      "category_id": "abandoned_vehicle",
+      "n": 209,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19123",
+      "category_id": "graffiti",
+      "n": 898,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19123",
+      "category_id": "illegal_dumping",
+      "n": 812,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19123",
+      "category_id": "missed_trash",
+      "n": 626,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19123",
+      "category_id": "pothole",
+      "n": 154,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19123",
+      "category_id": "sidewalk",
+      "n": 141,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19123",
+      "category_id": "streetlight",
+      "n": 101,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19123",
+      "category_id": "vacant_lot",
+      "n": 110,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19124",
+      "category_id": "abandoned_vehicle",
+      "n": 1231,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19124",
+      "category_id": "graffiti",
+      "n": 184,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19124",
+      "category_id": "illegal_dumping",
+      "n": 1348,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19124",
+      "category_id": "missed_trash",
+      "n": 1449,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19124",
+      "category_id": "pothole",
+      "n": 379,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19124",
+      "category_id": "sidewalk",
+      "n": 167,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19124",
+      "category_id": "streetlight",
+      "n": 383,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19124",
+      "category_id": "vacant_lot",
+      "n": 207,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19126",
+      "category_id": "abandoned_vehicle",
+      "n": 219,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19126",
+      "category_id": "graffiti",
+      "n": 15,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19126",
+      "category_id": "illegal_dumping",
+      "n": 289,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19126",
+      "category_id": "missed_trash",
+      "n": 542,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19126",
+      "category_id": "pothole",
+      "n": 123,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19126",
+      "category_id": "sidewalk",
+      "n": 26,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19126",
+      "category_id": "streetlight",
+      "n": 45,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19126",
+      "category_id": "vacant_lot",
+      "n": 29,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19143",
+      "category_id": "abandoned_vehicle",
+      "n": 1128,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19143",
+      "category_id": "graffiti",
+      "n": 1315,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19143",
+      "category_id": "illegal_dumping",
+      "n": 1893,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19143",
+      "category_id": "missed_trash",
+      "n": 2691,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19143",
+      "category_id": "pothole",
+      "n": 328,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19143",
+      "category_id": "sidewalk",
+      "n": 253,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19143",
+      "category_id": "streetlight",
+      "n": 285,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19143",
+      "category_id": "vacant_lot",
+      "n": 535,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19149",
+      "category_id": "abandoned_vehicle",
+      "n": 810,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19149",
+      "category_id": "graffiti",
+      "n": 105,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19149",
+      "category_id": "illegal_dumping",
+      "n": 400,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19149",
+      "category_id": "missed_trash",
+      "n": 616,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19149",
+      "category_id": "pothole",
+      "n": 231,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19149",
+      "category_id": "sidewalk",
+      "n": 120,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19149",
+      "category_id": "streetlight",
+      "n": 239,
+      "status": "ok"
+    },
+    {
+      "zip_code": "19149",
+      "category_id": "vacant_lot",
+      "n": 10,
+      "status": "ok"
+    }
+  ]
+}

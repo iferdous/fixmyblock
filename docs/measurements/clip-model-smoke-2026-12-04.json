@@ -1,0 +1,16 @@
+{
+  "model": "ViT-B-32",
+  "pretrained": "laion2b_s34b_b79k",
+  "checkpoint_sha256": "ac4f8c4b88af6d963118cbf40ad93176d092abbedfcb752601ae1866352656e6",
+  "architecture": "x86_64",
+  "system": "Linux",
+  "torch": "2.15.0+cpu",
+  "torch_threads": 2,
+  "model_load_seconds": 1.984,
+  "synthetic_tensor_forward_and_ranking": {
+    "n": 10,
+    "first_ms": 51.86,
+    "mean_ms": 49.6,
+    "p95_ms": 51.86
+  }
+}

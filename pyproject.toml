@@ -1,0 +1,13 @@
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = [".", "backend", "ml"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests", "ml", "scripts"]
+pythonpath = [".", "backend", "ml"]
+markers = ["integration: requires a PostGIS database or external network access"]
+addopts = "-m 'not integration'"

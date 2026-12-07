@@ -1,0 +1,168 @@
+{
+  "revision": "2e6e0555cc5cb8ddc21237c0a42b6ccd15bfbbcf",
+  "environment": {
+    "runner": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "architecture": "x86_64",
+    "processor": "x86_64",
+    "postgres": "16.16 (Debian 16.16-1.pgdg13+1)",
+    "postgis": "3.7.0"
+  },
+  "snapshot_run_id": 2,
+  "source_as_of": "2026-11-03T07:46:45+00:00",
+  "benchmark_category_id": "pothole",
+  "benchmark_zip": "19143",
+  "worked_median": {
+    "zip": {
+      "total": 344,
+      "open_count": 16,
+      "closed_count": 328,
+      "excluded_negative": 0,
+      "n": 328,
+      "median_days": 24.14,
+      "status": "ok",
+      "window_days": 730,
+      "window_start": "2024-11-03T07:46:45+00:00",
+      "window_end": "2026-11-03T07:46:45+00:00",
+      "as_of": "2026-11-03T07:46:45+00:00",
+      "source_updated_through": "2026-11-03T09:01:19+00:00",
+      "ingested_at": "2026-12-05T02:23:31.268393+00:00",
+      "coverage_complete": true,
+      "category_id": "pothole",
+      "zip_code": "19143"
+    },
+    "citywide": {
+      "total": 9294,
+      "open_count": 306,
+      "closed_count": 8988,
+      "excluded_negative": 0,
+      "n": 8988,
+      "median_days": 12.04,
+      "status": "ok",
+      "window_days": 730,
+      "window_start": "2024-11-03T07:46:45+00:00",
+      "window_end": "2026-11-03T07:46:45+00:00",
+      "as_of": "2026-11-03T07:46:45+00:00",
+      "source_updated_through": "2026-11-03T09:01:19+00:00",
+      "ingested_at": "2026-12-05T02:23:31.268393+00:00",
+      "coverage_complete": true,
+      "category_id": "pothole",
+      "zip_code": null
+    }
+  },
+  "nearby_examples": {
+    "place": "Woodland Avenue and South 54th Street",
+    "coordinates_source": "https://api.phila.gov/ais/v1/search/WOODLAND%20AVE%20%26%20S%2054TH%20ST",
+    "reference_at": "2026-12-04T20:00:00-06:00",
+    "radius_comparisons": [
+      {
+        "radius_m": 200,
+        "window_days": 90,
+        "as_of": "2026-11-03T07:46:45+00:00",
+        "window_start": "2026-09-06T02:00:00+00:00",
+        "window_end": "2026-11-03T07:46:45+00:00",
+        "coverage_complete": false,
+        "same_category_count": 0,
+        "related_category_count": 0,
+        "total_count": 0
+      },
+      {
+        "radius_m": 500,
+        "window_days": 90,
+        "as_of": "2026-11-03T07:46:45+00:00",
+        "window_start": "2026-09-06T02:00:00+00:00",
+        "window_end": "2026-11-03T07:46:45+00:00",
+        "coverage_complete": false,
+        "same_category_count": 0,
+        "related_category_count": 4,
+        "total_count": 4
+      },
+      {
+        "radius_m": 500,
+        "window_days": 180,
+        "as_of": "2026-11-03T07:46:45+00:00",
+        "window_start": "2026-06-08T02:00:00+00:00",
+        "window_end": "2026-11-03T07:46:45+00:00",
+        "coverage_complete": false,
+        "same_category_count": 1,
+        "related_category_count": 11,
+        "total_count": 12
+      }
+    ],
+    "query_indexes": [
+      "idx_service_requests_geom",
+      "idx_service_requests_requested"
+    ]
+  },
+  "timings": {
+    "uncached_zip_query": {
+      "n": 20,
+      "min_ms": 0.6505,
+      "p95_ms": 1.1985,
+      "max_ms": 1.6507
+    },
+    "cached_zip_query": {
+      "n": 20,
+      "min_ms": 0.0042,
+      "p95_ms": 0.0088,
+      "max_ms": 0.0182
+    },
+    "nearby_query": {
+      "n": 20,
+      "min_ms": 1.6361,
+      "p95_ms": 2.8163,
+      "max_ms": 2.9282
+    }
+  },
+  "quality": {
+    "stored_tickets": 426261,
+    "closed_tickets": 357627,
+    "excluded_negative_closures": 0,
+    "negative_closure_percent": 0.0
+  },
+  "workflow_run": "https://github.com/iferdous/FixMyBlock-311/actions/runs/47465788562",
+  "independent_carto_checks": {
+    "scope": [
+      {
+        "raw_rows": 1007743,
+        "information_requests": 581482,
+        "coordinate_rejects": 0,
+        "service_tickets": 426261,
+        "closed_tickets": 357627,
+        "negative_closures": 0
+      }
+    ],
+    "closure": [
+      {
+        "scope": "19143",
+        "n": 328,
+        "median_days": 24.14
+      },
+      {
+        "scope": "citywide",
+        "n": 8988,
+        "median_days": 12.04
+      }
+    ],
+    "nearby": [
+      {
+        "radius_m": 200,
+        "days": 90,
+        "same": 0,
+        "related": 0
+      },
+      {
+        "radius_m": 500,
+        "days": 90,
+        "same": 0,
+        "related": 4
+      },
+      {
+        "radius_m": 500,
+        "days": 180,
+        "same": 1,
+        "related": 11
+      }
+    ]
+  },
+  "independent_query_sql": "pipeline/source_audit.sql"
+}

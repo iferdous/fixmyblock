@@ -1,0 +1,372 @@
+{
+  "measured_at": "2026-12-04T21:57:09-06:00",
+  "revision": "44b941a28e23c3296cee91593fc491ac62539790",
+  "taxonomy": "philly-photo-v1",
+  "category_labels": {
+    "pothole": "Pothole Repair",
+    "abandoned_vehicle": "Abandoned Vehicle",
+    "graffiti": "Graffiti Removal",
+    "illegal_dumping": "Illegal Dumping",
+    "streetlight": "Street Light Outage",
+    "sidewalk": "Dangerous Sidewalk"
+  },
+  "prompt_version": "v1",
+  "prompt_sha256": "caf01bc8068be2c132def016aafb21e51beb4d76eea5755a2c279b9bd15027eb",
+  "manifest_sha256": "9161b0f42a0fdbc25739ea1b6bf3826863ab31be11e098d80599d5316ffb99fa",
+  "model": {
+    "architecture": "ViT-B-32",
+    "pretrained": "laion2b_s34b_b79k",
+    "hub_repository": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
+    "hub_revision": "1a25a446712ba5ee05982a381eed697ef9b435cf",
+    "filename": "open_clip_model.safetensors",
+    "sha256": "ac4f8c4b88af6d963118cbf40ad93176d092abbedfcb752601ae1866352656e6"
+  },
+  "environment": {
+    "system": "Linux",
+    "architecture": "x86_64",
+    "processor": "x86_64",
+    "torch": "2.15.0+cpu",
+    "open_clip": "4.2.2",
+    "pillow": "13.0.0",
+    "torch_threads": 2
+  },
+  "cohort": {
+    "rows_by_status": {
+      "candidate": 0,
+      "accepted": 66,
+      "excluded": 28
+    },
+    "accepted_by_pool": {
+      "baseline": {
+        "photos": 60,
+        "scenes": 60
+      },
+      "challenge": {
+        "photos": 6,
+        "scenes": 6
+      },
+      "dev": {
+        "photos": 0,
+        "scenes": 0
+      },
+      "demo": {
+        "photos": 0,
+        "scenes": 0
+      }
+    },
+    "baseline_by_category": {
+      "pothole": 10,
+      "abandoned_vehicle": 10,
+      "graffiti": 10,
+      "illegal_dumping": 10,
+      "streetlight": 10,
+      "sidewalk": 10
+    },
+    "baseline_sources": {
+      "wikimedia_commons": 60
+    },
+    "baseline_licences": {
+      "CC-BY-SA-4.0": 20,
+      "CC-BY-4.0": 12,
+      "CC-BY-SA-3.0": 11,
+      "CC-BY-3.0": 3,
+      "CC-BY-SA-2.0": 9,
+      "CC-BY-2.0": 5
+    }
+  },
+  "results": {
+    "single": {
+      "n": 60,
+      "top1": {
+        "correct": 58,
+        "accuracy": 0.9666666666666667,
+        "wilson_95": [
+          0.8863622572569172,
+          0.9908106807438017
+        ]
+      },
+      "top3": {
+        "correct": 60,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.9398281478579132,
+          0.9999999999999999
+        ]
+      },
+      "per_category": {
+        "pothole": {
+          "n": 10,
+          "predicted": 9,
+          "true_positive": 9,
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526315
+        },
+        "abandoned_vehicle": {
+          "n": 10,
+          "predicted": 11,
+          "true_positive": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        },
+        "graffiti": {
+          "n": 10,
+          "predicted": 10,
+          "true_positive": 10,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "illegal_dumping": {
+          "n": 10,
+          "predicted": 9,
+          "true_positive": 9,
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526315
+        },
+        "streetlight": {
+          "n": 10,
+          "predicted": 10,
+          "true_positive": 10,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "sidewalk": {
+          "n": 10,
+          "predicted": 11,
+          "true_positive": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        }
+      },
+      "confusion_matrix": {
+        "pothole": {
+          "pothole": 9,
+          "abandoned_vehicle": 0,
+          "graffiti": 0,
+          "illegal_dumping": 0,
+          "streetlight": 0,
+          "sidewalk": 1
+        },
+        "abandoned_vehicle": {
+          "pothole": 0,
+          "abandoned_vehicle": 10,
+          "graffiti": 0,
+          "illegal_dumping": 0,
+          "streetlight": 0,
+          "sidewalk": 0
+        },
+        "graffiti": {
+          "pothole": 0,
+          "abandoned_vehicle": 0,
+          "graffiti": 10,
+          "illegal_dumping": 0,
+          "streetlight": 0,
+          "sidewalk": 0
+        },
+        "illegal_dumping": {
+          "pothole": 0,
+          "abandoned_vehicle": 1,
+          "graffiti": 0,
+          "illegal_dumping": 9,
+          "streetlight": 0,
+          "sidewalk": 0
+        },
+        "streetlight": {
+          "pothole": 0,
+          "abandoned_vehicle": 0,
+          "graffiti": 0,
+          "illegal_dumping": 0,
+          "streetlight": 10,
+          "sidewalk": 0
+        },
+        "sidewalk": {
+          "pothole": 0,
+          "abandoned_vehicle": 0,
+          "graffiti": 0,
+          "illegal_dumping": 0,
+          "streetlight": 0,
+          "sidewalk": 10
+        }
+      },
+      "common_confusions": [
+        {
+          "actual": "illegal_dumping",
+          "predicted": "abandoned_vehicle",
+          "count": 1
+        },
+        {
+          "actual": "pothole",
+          "predicted": "sidewalk",
+          "count": 1
+        }
+      ],
+      "challenge": {
+        "n": 6,
+        "forced_top1_counts": {
+          "pothole": 0,
+          "abandoned_vehicle": 0,
+          "graffiti": 0,
+          "illegal_dumping": 0,
+          "streetlight": 3,
+          "sidewalk": 3
+        }
+      }
+    },
+    "ensemble": {
+      "n": 60,
+      "top1": {
+        "correct": 58,
+        "accuracy": 0.9666666666666667,
+        "wilson_95": [
+          0.8863622572569172,
+          0.9908106807438017
+        ]
+      },
+      "top3": {
+        "correct": 60,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.9398281478579132,
+          0.9999999999999999
+        ]
+      },
+      "per_category": {
+        "pothole": {
+          "n": 10,
+          "predicted": 9,
+          "true_positive": 9,
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526315
+        },
+        "abandoned_vehicle": {
+          "n": 10,
+          "predicted": 11,
+          "true_positive": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        },
+        "graffiti": {
+          "n": 10,
+          "predicted": 10,
+          "true_positive": 10,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "illegal_dumping": {
+          "n": 10,
+          "predicted": 9,
+          "true_positive": 9,
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526315
+        },
+        "streetlight": {
+          "n": 10,
+          "predicted": 10,
+          "true_positive": 10,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "sidewalk": {
+          "n": 10,
+          "predicted": 11,
+          "true_positive": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        }
+      },
+      "confusion_matrix": {
+        "pothole": {
+          "pothole": 9,
+          "abandoned_vehicle": 0,
+          "graffiti": 0,
+          "illegal_dumping": 0,
+          "streetlight": 0,
+          "sidewalk": 1
+        },
+        "abandoned_vehicle": {
+          "pothole": 0,
+          "abandoned_vehicle": 10,
+          "graffiti": 0,
+          "illegal_dumping": 0,
+          "streetlight": 0,
+          "sidewalk": 0
+        },
+        "graffiti": {
+          "pothole": 0,
+          "abandoned_vehicle": 0,
+          "graffiti": 10,
+          "illegal_dumping": 0,
+          "streetlight": 0,
+          "sidewalk": 0
+        },
+        "illegal_dumping": {
+          "pothole": 0,
+          "abandoned_vehicle": 1,
+          "graffiti": 0,
+          "illegal_dumping": 9,
+          "streetlight": 0,
+          "sidewalk": 0
+        },
+        "streetlight": {
+          "pothole": 0,
+          "abandoned_vehicle": 0,
+          "graffiti": 0,
+          "illegal_dumping": 0,
+          "streetlight": 10,
+          "sidewalk": 0
+        },
+        "sidewalk": {
+          "pothole": 0,
+          "abandoned_vehicle": 0,
+          "graffiti": 0,
+          "illegal_dumping": 0,
+          "streetlight": 0,
+          "sidewalk": 10
+        }
+      },
+      "common_confusions": [
+        {
+          "actual": "illegal_dumping",
+          "predicted": "abandoned_vehicle",
+          "count": 1
+        },
+        {
+          "actual": "pothole",
+          "predicted": "sidewalk",
+          "count": 1
+        }
+      ],
+      "challenge": {
+        "n": 6,
+        "forced_top1_counts": {
+          "pothole": 0,
+          "abandoned_vehicle": 0,
+          "graffiti": 0,
+          "illegal_dumping": 0,
+          "streetlight": 3,
+          "sidewalk": 3
+        }
+      }
+    }
+  },
+  "timing": {
+    "model_load_seconds": 1.86,
+    "ensemble_photo": {
+      "n": 66,
+      "first_ms": 65.0,
+      "mean_ms": 55.27,
+      "p95_ms": 61.37
+    }
+  }
+}

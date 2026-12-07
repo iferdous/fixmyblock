@@ -1,0 +1,13 @@
+{
+  "audit_date": "2026-12-05",
+  "measurement": "eval-zero-shot-2026-12-04.json",
+  "method": "One primary reason assigned from each original exclusion note after evaluation.",
+  "excluded_total": 28,
+  "by_primary_reason": {
+    "ambiguous_label_evidence": 9,
+    "outside_target_scope": 6,
+    "privacy_or_scene_safety": 5,
+    "rights_or_authorization": 4,
+    "same_scene": 4
+  }
+}

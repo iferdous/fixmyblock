@@ -1,0 +1,607 @@
+{
+  "source": "https://phl.carto.com/api/v2/sql",
+  "table": "public_cases_fc",
+  "observed_at_utc": "2026-12-05T00:42:36.226232+00:00",
+  "source_counts": {
+    "total": 5989519,
+    "distinct_request_ids": 5989519,
+    "information_requests": 3369853,
+    "information_conflicts": 122,
+    "earliest_created": "2014-01-01T01:45:06Z",
+    "latest_created": "2026-11-03T07:46:45Z",
+    "latest_updated": "2026-11-03T09:01:19Z",
+    "missing_update_time": 0
+  },
+  "filter_counts": {
+    "info_total": 3410200,
+    "directory_total": 40225,
+    "type_only_info": 7,
+    "complementary_count": 2579319
+  },
+  "top_service_names": [
+    {
+      "service_name": "Information Request",
+      "n": 3369968
+    },
+    {
+      "service_name": "Rubbish/Recyclable Material Collection",
+      "n": 348107
+    },
+    {
+      "service_name": "Abandoned Vehicle",
+      "n": 277393
+    },
+    {
+      "service_name": "Maintenance Complaint",
+      "n": 262302
+    },
+    {
+      "service_name": "Illegal Dumping",
+      "n": 250947
+    },
+    {
+      "service_name": "Street Defect",
+      "n": 171409
+    },
+    {
+      "service_name": "Graffiti Removal",
+      "n": 155104
+    },
+    {
+      "service_name": "Street Light Outage",
+      "n": 141652
+    },
+    {
+      "service_name": "Maintenance Residential or Commercial",
+      "n": 122622
+    },
+    {
+      "service_name": "LI Escalation",
+      "n": 61219
+    },
+    {
+      "service_name": "Other (Streets)",
+      "n": 59023
+    },
+    {
+      "service_name": "Traffic Signal Emergency",
+      "n": 47287
+    },
+    {
+      "service_name": "Street Trees",
+      "n": 46220
+    },
+    {
+      "service_name": "Construction Complaints",
+      "n": 44829
+    },
+    {
+      "service_name": "Sanitation / Dumpster Violation",
+      "n": 40339
+    },
+    {
+      "service_name": "Directory Assistance",
+      "n": 40225
+    },
+    {
+      "service_name": "Salting",
+      "n": 40077
+    },
+    {
+      "service_name": "License Complaint",
+      "n": 31517
+    },
+    {
+      "service_name": "Sanitation Violation",
+      "n": 31024
+    },
+    {
+      "service_name": "Vacant House or Commercial",
+      "n": 30291
+    },
+    {
+      "service_name": "Traffic (Other)",
+      "n": 30154
+    },
+    {
+      "service_name": "Smoke Detector",
+      "n": 28627
+    },
+    {
+      "service_name": "Dangerous Sidewalk",
+      "n": 26231
+    },
+    {
+      "service_name": "Alley Light Outage",
+      "n": 24947
+    },
+    {
+      "service_name": "Inlet Cleaning",
+      "n": 24789
+    },
+    {
+      "service_name": "Parks and Rec Safety and Maintenance",
+      "n": 22788
+    },
+    {
+      "service_name": "Eclipse Help",
+      "n": 16105
+    },
+    {
+      "service_name": "Right of Way Unit",
+      "n": 15920
+    },
+    {
+      "service_name": "Building Construction",
+      "n": 15323
+    },
+    {
+      "service_name": "Dangerous Building Complaint",
+      "n": 15321
+    }
+  ],
+  "status_values": [
+    {
+      "status": "Closed",
+      "n": 5892325
+    },
+    {
+      "status": "Open",
+      "n": 97194
+    }
+  ],
+  "source_fields": {
+    "cartodb_id": {
+      "type": "number",
+      "pgtype": "int8"
+    },
+    "the_geom": {
+      "type": "geometry",
+      "wkbtype": "Unknown",
+      "dims": 2,
+      "srid": 4326
+    },
+    "the_geom_webmercator": {
+      "type": "geometry",
+      "wkbtype": "Unknown",
+      "dims": 2,
+      "srid": 3857
+    },
+    "objectid": {
+      "type": "number",
+      "pgtype": "int4"
+    },
+    "service_request_id": {
+      "type": "number",
+      "pgtype": "int4"
+    },
+    "status": {
+      "type": "string",
+      "pgtype": "varchar"
+    },
+    "status_notes": {
+      "type": "string",
+      "pgtype": "varchar"
+    },
+    "service_name": {
+      "type": "string",
+      "pgtype": "varchar"
+    },
+    "service_code": {
+      "type": "string",
+      "pgtype": "varchar"
+    },
+    "agency_responsible": {
+      "type": "string",
+      "pgtype": "varchar"
+    },
+    "service_notice": {
+      "type": "string",
+      "pgtype": "varchar"
+    },
+    "requested_datetime": {
+      "type": "date",
+      "pgtype": "timestamptz"
+    },
+    "updated_datetime": {
+      "type": "date",
+      "pgtype": "timestamptz"
+    },
+    "expected_datetime": {
+      "type": "date",
+      "pgtype": "timestamptz"
+    },
+    "address": {
+      "type": "string",
+      "pgtype": "varchar"
+    },
+    "zipcode": {
+      "type": "string",
+      "pgtype": "varchar"
+    },
+    "media_url": {
+      "type": "string",
+      "pgtype": "varchar"
+    },
+    "lat": {
+      "type": "number",
+      "pgtype": "numeric"
+    },
+    "lon": {
+      "type": "number",
+      "pgtype": "numeric"
+    },
+    "subject": {
+      "type": "string",
+      "pgtype": "varchar"
+    },
+    "closed_datetime": {
+      "type": "date",
+      "pgtype": "timestamptz"
+    },
+    "gdb_geomattr_data": {
+      "type": "bytea",
+      "pgtype": "bytea"
+    },
+    "service_type": {
+      "type": "string",
+      "pgtype": "varchar"
+    }
+  },
+  "coordinate_probe_excluding_sr_ir01": {
+    "missing_either": 92231,
+    "partial_pairs": 0,
+    "missing_or_invalid_zip": 195279,
+    "min_lat": 31.912662,
+    "max_lat": 42.009524,
+    "min_lon": -106.4017612,
+    "max_lon": -74.95795438,
+    "outside_guardrails": 3,
+    "most_recent_day": "2026-11-03T00:00:00Z"
+  },
+  "city_extent_wgs84": {
+    "xmin": -75.28030675489221,
+    "ymin": 39.867471859708075,
+    "xmax": -74.95574856151568,
+    "ymax": 40.13793484111031,
+    "spatialReference": {
+      "wkid": 4326,
+      "latestWkid": 4326
+    }
+  },
+  "date_scope": [
+    {
+      "scope": "before documented coverage",
+      "total": 87247,
+      "info": 113
+    },
+    {
+      "scope": "documented coverage",
+      "total": 5902272,
+      "info": 3369855
+    }
+  ],
+  "october_2026_source_counts": {
+    "total": 32846,
+    "info": 20976,
+    "request_ids": 32846,
+    "tickets_missing_location": 141
+  },
+  "older_requests_updated_in_latest_source_week": 2080,
+  "candidate_route_variants_since_2024_11_04": [
+    {
+      "service_name": "Rubbish/Recyclable Material Collection",
+      "service_type": "Rubbish Collection",
+      "service_code": "SR-ST03",
+      "agency_responsible": "Streets Department",
+      "n": 46531
+    },
+    {
+      "service_name": "Abandoned Vehicle",
+      "service_type": "Abandoned Vehicle",
+      "service_code": "SR-PD01",
+      "agency_responsible": "Police Department",
+      "n": 42682
+    },
+    {
+      "service_name": "Illegal Dumping",
+      "service_type": "Illegal Dumping",
+      "service_code": "SR-ST02",
+      "agency_responsible": "Streets Department",
+      "n": 25904
+    },
+    {
+      "service_name": "Rubbish/Recyclable Material Collection",
+      "service_type": "Recyclables Collection",
+      "service_code": "SR-ST03",
+      "agency_responsible": "Streets Department",
+      "n": 24679
+    },
+    {
+      "service_name": "Graffiti Removal",
+      "service_type": "Graffiti Removal",
+      "service_code": "SR-CL01",
+      "agency_responsible": "Community Life Improvement Program",
+      "n": 12862
+    },
+    {
+      "service_name": "Maintenance Complaint",
+      "service_type": "Vacant Lot",
+      "service_code": null,
+      "agency_responsible": "Community Life Improvement Program",
+      "n": 11728
+    },
+    {
+      "service_name": "Street Light Outage",
+      "service_type": "Street Light Outage",
+      "service_code": "SR-ST04",
+      "agency_responsible": "Streets Department",
+      "n": 10656
+    },
+    {
+      "service_name": "Illegal Dumping",
+      "service_type": "Short Dumping",
+      "service_code": "SR-ST02",
+      "agency_responsible": "Streets Department",
+      "n": 10556
+    },
+    {
+      "service_name": "Street Defect",
+      "service_type": "Pothole Repair",
+      "service_code": "SR-ST01",
+      "agency_responsible": "Streets Department",
+      "n": 9291
+    },
+    {
+      "service_name": "Street Defect",
+      "service_type": "Ditch Repair",
+      "service_code": "SR-ST01",
+      "agency_responsible": "Streets Department",
+      "n": 7617
+    },
+    {
+      "service_name": "Street Defect",
+      "service_type": "Cave-In Repair",
+      "service_code": "SR-ST01",
+      "agency_responsible": "Streets Department",
+      "n": 6569
+    },
+    {
+      "service_name": "Dangerous Sidewalk",
+      "service_type": "Dangerous Sidewalk",
+      "service_code": "SR-ST09",
+      "agency_responsible": "Streets Department",
+      "n": 5438
+    },
+    {
+      "service_name": "Rubbish/Recyclable Material Collection",
+      "service_type": "Service Not Needed",
+      "service_code": "SR-ST03",
+      "agency_responsible": "Streets Department",
+      "n": 2044
+    },
+    {
+      "service_name": "Street Defect",
+      "service_type": "Depression",
+      "service_code": "SR-ST01",
+      "agency_responsible": "Streets Department",
+      "n": 1737
+    },
+    {
+      "service_name": "Street Light Outage",
+      "service_type": "Street Light(Other)",
+      "service_code": "SR-ST04",
+      "agency_responsible": "Streets Department",
+      "n": 1727
+    },
+    {
+      "service_name": "Street Defect",
+      "service_type": "Service Not Needed",
+      "service_code": "SR-ST01",
+      "agency_responsible": "Streets Department",
+      "n": 922
+    },
+    {
+      "service_name": "Graffiti Removal",
+      "service_type": "Service Not Needed",
+      "service_code": "SR-CL01",
+      "agency_responsible": "Community Life Improvement Program",
+      "n": 480
+    },
+    {
+      "service_name": "Dangerous Sidewalk",
+      "service_type": "ADA Curb Ramp",
+      "service_code": "SR-ST09",
+      "agency_responsible": "Streets Department",
+      "n": 377
+    },
+    {
+      "service_name": "Street Defect",
+      "service_type": "Push-Up",
+      "service_code": "SR-ST01",
+      "agency_responsible": "Streets Department",
+      "n": 204
+    },
+    {
+      "service_name": "Street Light Outage",
+      "service_type": "Service Not Needed",
+      "service_code": "SR-ST04",
+      "agency_responsible": "Streets Department",
+      "n": 70
+    },
+    {
+      "service_name": "Maintenance Complaint",
+      "service_type": "Vacant Lot",
+      "service_code": null,
+      "agency_responsible": "License & Inspections",
+      "n": 53
+    },
+    {
+      "service_name": "Illegal Dumping",
+      "service_type": "Service Not Needed",
+      "service_code": "SR-ST02",
+      "agency_responsible": "Streets Department",
+      "n": 27
+    },
+    {
+      "service_name": "Abandoned Vehicle",
+      "service_type": "Service Not Needed",
+      "service_code": "SR-PD01",
+      "agency_responsible": "Police Department",
+      "n": 14
+    },
+    {
+      "service_name": "Rubbish/Recyclable Material Collection",
+      "service_type": "Service Not Needed",
+      "service_code": "SR-ST03",
+      "agency_responsible": "Philly311 Contact Center",
+      "n": 5
+    },
+    {
+      "service_name": "Abandoned Vehicle",
+      "service_type": "Abandoned Vehicle",
+      "service_code": "SR-PD01",
+      "agency_responsible": "Philly311 Contact Center",
+      "n": 3
+    },
+    {
+      "service_name": "Abandoned Vehicle",
+      "service_type": "Miscellaneous",
+      "service_code": "SR-PD01",
+      "agency_responsible": "Police Department",
+      "n": 1
+    },
+    {
+      "service_name": "Dangerous Sidewalk",
+      "service_type": "Sanitation Violation",
+      "service_code": "SR-ST09",
+      "agency_responsible": "Streets Department",
+      "n": 1
+    },
+    {
+      "service_name": "Illegal Dumping",
+      "service_type": "Illegal Dumping",
+      "service_code": "SR-ST02",
+      "agency_responsible": "Philly311 Contact Center",
+      "n": 1
+    },
+    {
+      "service_name": "Illegal Dumping",
+      "service_type": "Sanitation Violation",
+      "service_code": "SR-ST02",
+      "agency_responsible": "Streets Department",
+      "n": 1
+    },
+    {
+      "service_name": "Illegal Dumping",
+      "service_type": null,
+      "service_code": "SR-ST02",
+      "agency_responsible": "Streets Department",
+      "n": 1
+    },
+    {
+      "service_name": "Rubbish/Recyclable Material Collection",
+      "service_type": "Rubbish Collection",
+      "service_code": "SR-ST03",
+      "agency_responsible": "Philly311 Contact Center",
+      "n": 1
+    }
+  ],
+  "scope_comparison": [
+    {
+      "name": "october_sample",
+      "start_local": "2026-10-01T00:00:00Z",
+      "end_exclusive_local": "2026-11-01",
+      "rows": 32846,
+      "information_requests": 20976
+    },
+    {
+      "name": "two_year_history",
+      "start_local": "2024-11-04T00:00:00Z",
+      "end_exclusive_local": "2026-11-04",
+      "rows": 1004497,
+      "information_requests": 579150
+    },
+    {
+      "name": "published_history",
+      "start_local": "2014-12-08T00:00:00Z",
+      "end_exclusive_local": "2026-11-04",
+      "rows": 5902272,
+      "information_requests": 3410087
+    }
+  ],
+  "redacted_examples": [
+    {
+      "sample_group": "information",
+      "sample_number": 1,
+      "service_name": "Information Request",
+      "service_type": "Information Request",
+      "service_code": "SR-IR01",
+      "agency_responsible": "Philly311 Contact Center",
+      "status": "Closed",
+      "requested_day": "2026-10-15T00:00:00Z",
+      "closed_day": "2026-10-16T00:00:00Z",
+      "has_coordinate_pair": true
+    },
+    {
+      "sample_group": "information",
+      "sample_number": 2,
+      "service_name": "Information Request",
+      "service_type": "Information Request",
+      "service_code": "SR-IR01",
+      "agency_responsible": "Philly311 Contact Center",
+      "status": "Closed",
+      "requested_day": "2026-10-15T00:00:00Z",
+      "closed_day": "2026-10-16T00:00:00Z",
+      "has_coordinate_pair": false
+    },
+    {
+      "sample_group": "information",
+      "sample_number": 3,
+      "service_name": "Information Request",
+      "service_type": "Information Request",
+      "service_code": "SR-IR01",
+      "agency_responsible": "Philly311 Contact Center",
+      "status": "Closed",
+      "requested_day": "2026-10-15T00:00:00Z",
+      "closed_day": "2026-10-16T00:00:00Z",
+      "has_coordinate_pair": false
+    },
+    {
+      "sample_group": "service",
+      "sample_number": 1,
+      "service_name": "Abandoned Vehicle",
+      "service_type": "Abandoned Vehicle",
+      "service_code": "SR-PD01",
+      "agency_responsible": "Police Department",
+      "status": "Open",
+      "requested_day": "2026-10-15T00:00:00Z",
+      "closed_day": null,
+      "has_coordinate_pair": true
+    },
+    {
+      "sample_group": "service",
+      "sample_number": 2,
+      "service_name": "Street Defect",
+      "service_type": "Pothole Repair",
+      "service_code": "SR-ST01",
+      "agency_responsible": "Streets Department",
+      "status": "Closed",
+      "requested_day": "2026-10-15T00:00:00Z",
+      "closed_day": "2026-10-20T00:00:00Z",
+      "has_coordinate_pair": true
+    },
+    {
+      "sample_group": "service",
+      "sample_number": 3,
+      "service_name": "Dangerous Sidewalk",
+      "service_type": "Dangerous Sidewalk",
+      "service_code": "SR-ST09",
+      "agency_responsible": "Streets Department",
+      "status": "Closed",
+      "requested_day": "2026-10-15T00:00:00Z",
+      "closed_day": "2026-10-23T00:00:00Z",
+      "has_coordinate_pair": true
+    }
+  ]
+}

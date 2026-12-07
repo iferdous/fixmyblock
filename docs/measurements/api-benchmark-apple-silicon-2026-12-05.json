@@ -1,0 +1,22 @@
+{
+  "measured_at": "2026-12-05T16:41:17-06:00",
+  "revision": "c1b62d28af3f2660537b18d298bd8de909d24304",
+  "system": "Darwin",
+  "architecture": "arm64",
+  "cpu": "Apple M1 (Virtual)",
+  "model_version": "clip-ViT-B-32-zero-shot-prompts-v1",
+  "classify": {
+    "n": 20,
+    "p50_ms": 117.16,
+    "p95_ms": 204.181,
+    "example_category": "pothole",
+    "eval_n": 30,
+    "requires_confirmation": true,
+    "p50_target_ms": 2000,
+    "p95_target_ms": 5000
+  },
+  "model_startup": {
+    "n": 1,
+    "ms": 10999.78
+  }
+}

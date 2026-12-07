@@ -1,0 +1,107 @@
+{
+  "measured_at": "2026-12-05T17:28:35-06:00",
+  "map_library": "maplibre-gl",
+  "tile_source": "https://tiles.openfreemap.org/styles/positron",
+  "css_approach": "plain-css-tokens",
+  "vitest": {
+    "test_files": 5,
+    "tests_passed": 18
+  },
+  "demo_cases": [
+    {
+      "id": "pothole-woodland",
+      "photo_id": "PUB-61002",
+      "category": "pothole",
+      "top1_score": 0.9907,
+      "zip_code": "19143",
+      "median_days": 24.14,
+      "history_n": 328,
+      "nearby_total_count": 1,
+      "licence_id": "CC-BY-SA-4.0",
+      "exif_stripped": true
+    },
+    {
+      "id": "abandoned-vehicle-south",
+      "photo_id": "PUB-42015",
+      "category": "abandoned_vehicle",
+      "top1_score": 1.0,
+      "zip_code": "19148",
+      "median_days": 210.82,
+      "history_n": 317,
+      "nearby_total_count": 5,
+      "licence_id": "CC-BY-SA-4.0",
+      "exif_stripped": true
+    },
+    {
+      "id": "graffiti-bella-vista",
+      "photo_id": "PUB-43016",
+      "category": "graffiti",
+      "top1_score": 1.0,
+      "zip_code": "19147",
+      "median_days": 5.41,
+      "history_n": 1120,
+      "nearby_total_count": 1,
+      "licence_id": "CC-BY-SA-4.0",
+      "exif_stripped": true
+    },
+    {
+      "id": "illegal-dumping-kensington",
+      "photo_id": "PUB-44004",
+      "category": "illegal_dumping",
+      "top1_score": 0.9999,
+      "zip_code": "19134",
+      "median_days": 6.89,
+      "history_n": 2157,
+      "nearby_total_count": 4,
+      "licence_id": "CC-BY-SA-3.0",
+      "exif_stripped": true
+    },
+    {
+      "id": "streetlight-north-philly",
+      "photo_id": "PUB-45006",
+      "category": "streetlight",
+      "top1_score": 1.0,
+      "zip_code": "19122",
+      "median_days": 89.95,
+      "history_n": 99,
+      "nearby_total_count": 1,
+      "licence_id": "CC-BY-4.0",
+      "exif_stripped": true
+    },
+    {
+      "id": "sidewalk-powelton",
+      "photo_id": "PUB-46004",
+      "category": "sidewalk",
+      "top1_score": 0.9999,
+      "zip_code": "19104",
+      "median_days": 16.67,
+      "history_n": 187,
+      "nearby_total_count": 2,
+      "licence_id": "CC-BY-SA-4.0",
+      "exif_stripped": true
+    }
+  ],
+  "playwright_smoke_saved_demo": {
+    "environment": "local macOS headless Google Chrome",
+    "ci_executed": false,
+    "mode": "demo",
+    "badge": "Saved demo only",
+    "first_card_ms": 1694.35,
+    "rounds": 5,
+    "demo_click_ms": [738.7, 45.47, 63.03, 84.12, 110.4],
+    "mobile_answer_y": 1229,
+    "mobile_map_y": 2770
+  },
+  "playwright_smoke_live_classify": {
+    "environment": "local Apple Silicon macOS headless Google Chrome + live FastAPI OpenCLIP ViT-B-32 (PostGIS inactive locally)",
+    "ci_executed": false,
+    "mode": "live",
+    "badge": "Live API: connected",
+    "first_card_ms": 2126.82,
+    "rounds": 5,
+    "demo_click_ms": [851.54, 244.33, 240.97, 231.92, 292.78],
+    "mobile_answer_y": 1105,
+    "mobile_map_y": 2646
+  },
+  "four_g_measured": false
+}

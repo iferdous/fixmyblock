@@ -1,0 +1,618 @@
+{
+  "scope": "Disposable off-Mac benchmark database",
+  "runner": "GitHub-hosted ubuntu-24.04",
+  "workflow_run": "https://github.com/iferdous/FixMyBlock-311/actions/runs/47457206528",
+  "git_commit": "eeae5a94bc9d268496f7cf434989023c116c2665",
+  "runs": {
+    "october_backfill": {
+      "run_id": 1,
+      "source": "https://phl.carto.com/api/v2/sql",
+      "mode": "backfill",
+      "plan": {
+        "source": {
+          "latest_created": "2026-11-03T07:46:45Z",
+          "latest_updated": "2026-11-03T09:01:19Z",
+          "source_row_count": 5989519
+        },
+        "created_end": "2026-11-01",
+        "scope_start": "2026-10-01",
+        "recheck_days": 14,
+        "created_start": "2026-10-01"
+      },
+      "started_at": "2026-12-05 00:50:41.455969+00:00",
+      "finished_at": "2026-12-05 00:51:26.510897+00:00",
+      "wall_seconds": 45.054928,
+      "postgres": "16.16 (Debian 16.16-1.pgdg13+1)",
+      "postgis": "3.7.0",
+      "windows_committed": 45,
+      "totals": {
+        "rows_fetched": 48119,
+        "rows_inserted": 11870,
+        "rows_updated": 0,
+        "rows_unchanged": 5409,
+        "rows_skipped_info_requests": 30840,
+        "rows_failed": 0,
+        "rows_without_location": 195,
+        "rows_without_zip": 211,
+        "http_retries": 0,
+        "rate_limits": 0,
+        "csv_fallbacks": 0
+      },
+      "by_pass": {
+        "created": {
+          "rows_fetched": 32846,
+          "rows_inserted": 11870,
+          "rows_updated": 0,
+          "rows_unchanged": 0,
+          "rows_skipped_info_requests": 20976,
+          "rows_failed": 0,
+          "rows_without_location": 141,
+          "rows_without_zip": 149,
+          "http_retries": 0,
+          "rate_limits": 0,
+          "csv_fallbacks": 0
+        },
+        "recheck": {
+          "rows_fetched": 15273,
+          "rows_inserted": 0,
+          "rows_updated": 0,
+          "rows_unchanged": 5409,
+          "rows_skipped_info_requests": 9864,
+          "rows_failed": 0,
+          "rows_without_location": 54,
+          "rows_without_zip": 62,
+          "http_retries": 0,
+          "rate_limits": 0,
+          "csv_fallbacks": 0
+        }
+      },
+      "database_scope": {
+        "rows_in_scope": 11870,
+        "no_location": 141,
+        "no_zip": 149,
+        "negative_closure": 0
+      },
+      "top_service_names": [
+        {
+          "service_name": "Maintenance Complaint",
+          "n": 2524
+        },
+        {
+          "service_name": "Rubbish/Recyclable Material Collection",
+          "n": 1800
+        },
+        {
+          "service_name": "Illegal Dumping",
+          "n": 1101
+        },
+        {
+          "service_name": "Abandoned Vehicle",
+          "n": 877
+        },
+        {
+          "service_name": "Other (Streets)",
+          "n": 514
+        },
+        {
+          "service_name": "Sanitation Violation",
+          "n": 496
+        },
+        {
+          "service_name": "Street Defect",
+          "n": 461
+        },
+        {
+          "service_name": "License Complaint",
+          "n": 421
+        },
+        {
+          "service_name": "Construction Complaints",
+          "n": 391
+        },
+        {
+          "service_name": "Smoke Detector",
+          "n": 275
+        },
+        {
+          "service_name": "Street Trees",
+          "n": 270
+        },
+        {
+          "service_name": "Street Light Outage",
+          "n": 225
+        },
+        {
+          "service_name": "Traffic Signal Emergency",
+          "n": 215
+        },
+        {
+          "service_name": "Dangerous Sidewalk",
+          "n": 177
+        },
+        {
+          "service_name": "Traffic (Other)",
+          "n": 169
+        },
+        {
+          "service_name": "Inlet Cleaning",
+          "n": 162
+        },
+        {
+          "service_name": "Fire Safety Complaint",
+          "n": 156
+        },
+        {
+          "service_name": "LI Escalation",
+          "n": 150
+        },
+        {
+          "service_name": "Dangerous Building Complaint",
+          "n": 131
+        },
+        {
+          "service_name": "Digital Navigator Request",
+          "n": 117
+        },
+        {
+          "service_name": "Dead Animal in Street",
+          "n": 112
+        },
+        {
+          "service_name": "Graffiti Removal",
+          "n": 111
+        },
+        {
+          "service_name": "Alley Light Outage",
+          "n": 84
+        },
+        {
+          "service_name": "Street Paving",
+          "n": 81
+        },
+        {
+          "service_name": "Other from 311-Hwy",
+          "n": 75
+        },
+        {
+          "service_name": "Parks and Rec Safety and Maintenance",
+          "n": 75
+        },
+        {
+          "service_name": "Miscellaneous",
+          "n": 70
+        },
+        {
+          "service_name": "Traffic Calming Request",
+          "n": 70
+        },
+        {
+          "service_name": "Right of Way Unit",
+          "n": 68
+        },
+        {
+          "service_name": "Dumpster Violation",
+          "n": 62
+        }
+      ],
+      "status_values": [
+        {
+          "status": "Closed",
+          "n": 6317
+        },
+        {
+          "status": "Open",
+          "n": 5553
+        }
+      ],
+      "requested_years": [
+        {
+          "requested_year": 2026,
+          "n": 11870
+        }
+      ]
+    },
+    "repeat_load": {
+      "run_id": 2,
+      "source": "https://phl.carto.com/api/v2/sql",
+      "mode": "backfill",
+      "plan": {
+        "source": {
+          "latest_created": "2026-11-03T07:46:45Z",
+          "latest_updated": "2026-11-03T09:01:19Z",
+          "source_row_count": 5989519
+        },
+        "created_end": "2026-11-01",
+        "scope_start": "2026-10-01",
+        "recheck_days": 0,
+        "created_start": "2026-10-01"
+      },
+      "started_at": "2026-12-05 00:51:27.443150+00:00",
+      "finished_at": "2026-12-05 00:51:57.976043+00:00",
+      "wall_seconds": 30.532893,
+      "postgres": "16.16 (Debian 16.16-1.pgdg13+1)",
+      "postgis": "3.7.0",
+      "windows_committed": 31,
+      "totals": {
+        "rows_fetched": 32846,
+        "rows_inserted": 0,
+        "rows_updated": 0,
+        "rows_unchanged": 11870,
+        "rows_skipped_info_requests": 20976,
+        "rows_failed": 0,
+        "rows_without_location": 141,
+        "rows_without_zip": 149,
+        "http_retries": 0,
+        "rate_limits": 0,
+        "csv_fallbacks": 0
+      },
+      "by_pass": {
+        "created": {
+          "rows_fetched": 32846,
+          "rows_inserted": 0,
+          "rows_updated": 0,
+          "rows_unchanged": 11870,
+          "rows_skipped_info_requests": 20976,
+          "rows_failed": 0,
+          "rows_without_location": 141,
+          "rows_without_zip": 149,
+          "http_retries": 0,
+          "rate_limits": 0,
+          "csv_fallbacks": 0
+        }
+      },
+      "database_scope": {
+        "rows_in_scope": 11870,
+        "no_location": 141,
+        "no_zip": 149,
+        "negative_closure": 0
+      },
+      "top_service_names": [
+        {
+          "service_name": "Maintenance Complaint",
+          "n": 2524
+        },
+        {
+          "service_name": "Rubbish/Recyclable Material Collection",
+          "n": 1800
+        },
+        {
+          "service_name": "Illegal Dumping",
+          "n": 1101
+        },
+        {
+          "service_name": "Abandoned Vehicle",
+          "n": 877
+        },
+        {
+          "service_name": "Other (Streets)",
+          "n": 514
+        },
+        {
+          "service_name": "Sanitation Violation",
+          "n": 496
+        },
+        {
+          "service_name": "Street Defect",
+          "n": 461
+        },
+        {
+          "service_name": "License Complaint",
+          "n": 421
+        },
+        {
+          "service_name": "Construction Complaints",
+          "n": 391
+        },
+        {
+          "service_name": "Smoke Detector",
+          "n": 275
+        },
+        {
+          "service_name": "Street Trees",
+          "n": 270
+        },
+        {
+          "service_name": "Street Light Outage",
+          "n": 225
+        },
+        {
+          "service_name": "Traffic Signal Emergency",
+          "n": 215
+        },
+        {
+          "service_name": "Dangerous Sidewalk",
+          "n": 177
+        },
+        {
+          "service_name": "Traffic (Other)",
+          "n": 169
+        },
+        {
+          "service_name": "Inlet Cleaning",
+          "n": 162
+        },
+        {
+          "service_name": "Fire Safety Complaint",
+          "n": 156
+        },
+        {
+          "service_name": "LI Escalation",
+          "n": 150
+        },
+        {
+          "service_name": "Dangerous Building Complaint",
+          "n": 131
+        },
+        {
+          "service_name": "Digital Navigator Request",
+          "n": 117
+        },
+        {
+          "service_name": "Dead Animal in Street",
+          "n": 112
+        },
+        {
+          "service_name": "Graffiti Removal",
+          "n": 111
+        },
+        {
+          "service_name": "Alley Light Outage",
+          "n": 84
+        },
+        {
+          "service_name": "Street Paving",
+          "n": 81
+        },
+        {
+          "service_name": "Other from 311-Hwy",
+          "n": 75
+        },
+        {
+          "service_name": "Parks and Rec Safety and Maintenance",
+          "n": 75
+        },
+        {
+          "service_name": "Miscellaneous",
+          "n": 70
+        },
+        {
+          "service_name": "Traffic Calming Request",
+          "n": 70
+        },
+        {
+          "service_name": "Right of Way Unit",
+          "n": 68
+        },
+        {
+          "service_name": "Dumpster Violation",
+          "n": 62
+        }
+      ],
+      "status_values": [
+        {
+          "status": "Closed",
+          "n": 6317
+        },
+        {
+          "status": "Open",
+          "n": 5553
+        }
+      ],
+      "requested_years": [
+        {
+          "requested_year": 2026,
+          "n": 11870
+        }
+      ]
+    },
+    "incremental_refresh": {
+      "run_id": 3,
+      "source": "https://phl.carto.com/api/v2/sql",
+      "mode": "refresh",
+      "plan": {
+        "source": {
+          "latest_created": "2026-11-03T07:46:45Z",
+          "latest_updated": "2026-11-03T09:01:19Z",
+          "source_row_count": 5989519
+        },
+        "created_end": "2026-11-04",
+        "scope_start": "2026-10-01",
+        "updated_end": "2026-11-04",
+        "recheck_days": 0,
+        "created_start": "2026-10-05",
+        "updated_start": "2026-10-05"
+      },
+      "started_at": "2026-12-05 00:51:58.849103+00:00",
+      "finished_at": "2026-12-05 00:52:58.319901+00:00",
+      "wall_seconds": 59.470798,
+      "postgres": "16.16 (Debian 16.16-1.pgdg13+1)",
+      "postgis": "3.7.0",
+      "windows_committed": 60,
+      "totals": {
+        "rows_fetched": 64178,
+        "rows_inserted": 679,
+        "rows_updated": 0,
+        "rows_unchanged": 22829,
+        "rows_skipped_info_requests": 40670,
+        "rows_failed": 0,
+        "rows_without_location": 483,
+        "rows_without_zip": 484,
+        "http_retries": 0,
+        "rate_limits": 0,
+        "csv_fallbacks": 0
+      },
+      "by_pass": {
+        "created": {
+          "rows_fetched": 31668,
+          "rows_inserted": 679,
+          "rows_updated": 0,
+          "rows_unchanged": 10676,
+          "rows_skipped_info_requests": 20313,
+          "rows_failed": 0,
+          "rows_without_location": 239,
+          "rows_without_zip": 239,
+          "http_retries": 0,
+          "rate_limits": 0,
+          "csv_fallbacks": 0
+        },
+        "updated": {
+          "rows_fetched": 32510,
+          "rows_inserted": 0,
+          "rows_updated": 0,
+          "rows_unchanged": 12153,
+          "rows_skipped_info_requests": 20357,
+          "rows_failed": 0,
+          "rows_without_location": 244,
+          "rows_without_zip": 245,
+          "http_retries": 0,
+          "rate_limits": 0,
+          "csv_fallbacks": 0
+        }
+      },
+      "database_scope": {
+        "rows_in_scope": 12549,
+        "no_location": 245,
+        "no_zip": 246,
+        "negative_closure": 0
+      },
+      "top_service_names": [
+        {
+          "service_name": "Maintenance Complaint",
+          "n": 2651
+        },
+        {
+          "service_name": "Rubbish/Recyclable Material Collection",
+          "n": 1855
+        },
+        {
+          "service_name": "Illegal Dumping",
+          "n": 1169
+        },
+        {
+          "service_name": "Abandoned Vehicle",
+          "n": 917
+        },
+        {
+          "service_name": "Other (Streets)",
+          "n": 530
+        },
+        {
+          "service_name": "Sanitation Violation",
+          "n": 529
+        },
+        {
+          "service_name": "Street Defect",
+          "n": 478
+        },
+        {
+          "service_name": "License Complaint",
+          "n": 439
+        },
+        {
+          "service_name": "Construction Complaints",
+          "n": 411
+        },
+        {
+          "service_name": "Smoke Detector",
+          "n": 287
+        },
+        {
+          "service_name": "Street Trees",
+          "n": 277
+        },
+        {
+          "service_name": "Street Light Outage",
+          "n": 239
+        },
+        {
+          "service_name": "Traffic Signal Emergency",
+          "n": 230
+        },
+        {
+          "service_name": "Dangerous Sidewalk",
+          "n": 202
+        },
+        {
+          "service_name": "Traffic (Other)",
+          "n": 178
+        },
+        {
+          "service_name": "Fire Safety Complaint",
+          "n": 170
+        },
+        {
+          "service_name": "Inlet Cleaning",
+          "n": 168
+        },
+        {
+          "service_name": "Miscellaneous",
+          "n": 164
+        },
+        {
+          "service_name": "LI Escalation",
+          "n": 150
+        },
+        {
+          "service_name": "Dangerous Building Complaint",
+          "n": 137
+        },
+        {
+          "service_name": "Graffiti Removal",
+          "n": 124
+        },
+        {
+          "service_name": "Digital Navigator Request",
+          "n": 122
+        },
+        {
+          "service_name": "Dead Animal in Street",
+          "n": 116
+        },
+        {
+          "service_name": "Alley Light Outage",
+          "n": 87
+        },
+        {
+          "service_name": "Street Paving",
+          "n": 85
+        },
+        {
+          "service_name": "Parks and Rec Safety and Maintenance",
+          "n": 80
+        },
+        {
+          "service_name": "Other from 311-Hwy",
+          "n": 75
+        },
+        {
+          "service_name": "Right of Way Unit",
+          "n": 73
+        },
+        {
+          "service_name": "Traffic Calming Request",
+          "n": 73
+        },
+        {
+          "service_name": "Complaint (Streets)",
+          "n": 72
+        }
+      ],
+      "status_values": [
+        {
+          "status": "Closed",
+          "n": 6343
+        },
+        {
+          "status": "Open",
+          "n": 6206
+        }
+      ],
+      "requested_years": [
+        {
+          "requested_year": 2026,
+          "n": 12549
+        }
+      ]
+    }
+  }
+}

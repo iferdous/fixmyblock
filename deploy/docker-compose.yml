@@ -1,0 +1,44 @@
+# Local 1:1 reproduction of the co-located PostGIS + FastAPI host before Fly.io deployment.
+# Note: In production on a single Fly.io machine, sharing one VM between Postgres+PostGIS and
+# OpenCLIP reduces fixed DB cost to $0 extra, with the tradeoff that a VM crash affects both.
+services:
+  postgis:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: fixmyblock
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-fixmyblock-local}
+      POSTGRES_DB: fixmyblock
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ../pipeline/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fixmyblock -d fixmyblock"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  api:
+    build:
+      context: ..
+      dockerfile: backend/Dockerfile
+    depends_on:
+      postgis:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://fixmyblock:${POSTGRES_PASSWORD:-fixmyblock-local}@postgis:5432/fixmyblock
+      ALLOW_MODEL_DOWNLOAD: ${ALLOW_MODEL_DOWNLOAD:-true}
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-http://localhost:5173}
+      MAX_UPLOAD_MB: 10
+      CLIP_THREADS: 2
+      OFFICIAL_311_FORM_URL: https://iframe.publicstuff.com/#?client_id=242
+      PILOT_LOG_PATH: /data/pilot/stage11.pilot.jsonl
+    ports:
+      - "8000:8000"
+    volumes:
+      - api_data:/data
+
+volumes:
+  pgdata:
+  api_data:
